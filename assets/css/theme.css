@@ -1,0 +1,9 @@
+.theme{
+    --Primary-color: #B8860B;
+    --Secondary-color: #5C4308;
+    --gold-shine: linear-gradient(120deg, #9F801B 0%, #D4AF37 35%, #F5D77F 50%, #D4AF37 65%, #9F801B 100%);
+    --button-color: #9F801B;
+    --button-hover-color: #7D6212;
+    --button-text-color: #fff;
+    --button-text-hover-color: #fff;
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="goldShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9F801B" />
+      <stop offset="35%" stop-color="#D4AF37" />
+      <stop offset="55%" stop-color="#F5D77F" />
+      <stop offset="80%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#9F801B" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#241C0A" />
+      <stop offset="100%" stop-color="#120E04" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="url(#goldShine)" stroke-width="3" />
+  <path d="M16 46V18h5.5l10.5 16.5L42.5 18H48v28h-5.2V27.6L33.5 42h-3L21.2 27.6V46H16z" fill="url(#goldShine)" />
+</svg>
